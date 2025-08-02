@@ -1,0 +1,85 @@
+[ {
+  "isWinner" : true,
+  "year" : "2013",
+  "awards" : "3",
+  "movieName" : "12 Years a Slave",
+  "epochTime" : 1754150552,
+  "nomination" : "9"
+}, {
+  "isWinner" : false,
+  "year" : "2013",
+  "awards" : "7",
+  "movieName" : "Gravity",
+  "epochTime" : 1754150552,
+  "nomination" : "10"
+}, {
+  "isWinner" : false,
+  "year" : "2013",
+  "awards" : "3",
+  "movieName" : "Dallas Buyers Club",
+  "epochTime" : 1754150552,
+  "nomination" : "6"
+}, {
+  "isWinner" : false,
+  "year" : "2013",
+  "awards" : "2",
+  "movieName" : "Frozen",
+  "epochTime" : 1754150552,
+  "nomination" : "2"
+}, {
+  "isWinner" : false,
+  "year" : "2013",
+  "awards" : "2",
+  "movieName" : "The Great Gatsby",
+  "epochTime" : 1754150552,
+  "nomination" : "2"
+}, {
+  "isWinner" : false,
+  "year" : "2013",
+  "awards" : "1",
+  "movieName" : "Her",
+  "epochTime" : 1754150552,
+  "nomination" : "5"
+}, {
+  "isWinner" : false,
+  "year" : "2013",
+  "awards" : "1",
+  "movieName" : "Blue Jasmine",
+  "epochTime" : 1754150553,
+  "nomination" : "3"
+}, {
+  "isWinner" : false,
+  "year" : "2013",
+  "awards" : "1",
+  "movieName" : "Mr Hublot",
+  "epochTime" : 1754150553,
+  "nomination" : "1"
+}, {
+  "isWinner" : false,
+  "year" : "2013",
+  "awards" : "1",
+  "movieName" : "The Lady in Number 6: Music Saved My Life",
+  "epochTime" : 1754150553,
+  "nomination" : "1"
+}, {
+  "isWinner" : false,
+  "year" : "2013",
+  "awards" : "1",
+  "movieName" : "Helium",
+  "epochTime" : 1754150553,
+  "nomination" : "1"
+}, {
+  "isWinner" : false,
+  "year" : "2013",
+  "awards" : "1",
+  "movieName" : "The Great Beauty",
+  "epochTime" : 1754150553,
+  "nomination" : "1"
+}, {
+  "isWinner" : false,
+  "year" : "2013",
+  "awards" : "1",
+  "movieName" : "20 Feet from Stardom",
+  "epochTime" : 1754150553,
+  "nomination" : "1"
+} ]

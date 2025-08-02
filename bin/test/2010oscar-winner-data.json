@@ -1,0 +1,92 @@
+[ {
+  "isWinner" : true,
+  "year" : "2010",
+  "awards" : "4",
+  "movieName" : "The King's Speech",
+  "epochTime" : 1754150562,
+  "nomination" : "12"
+}, {
+  "isWinner" : false,
+  "year" : "2010",
+  "awards" : "4",
+  "movieName" : "Inception",
+  "epochTime" : 1754150562,
+  "nomination" : "8"
+}, {
+  "isWinner" : false,
+  "year" : "2010",
+  "awards" : "3",
+  "movieName" : "The Social Network",
+  "epochTime" : 1754150562,
+  "nomination" : "8"
+}, {
+  "isWinner" : false,
+  "year" : "2010",
+  "awards" : "2",
+  "movieName" : "The Fighter",
+  "epochTime" : 1754150563,
+  "nomination" : "7"
+}, {
+  "isWinner" : false,
+  "year" : "2010",
+  "awards" : "2",
+  "movieName" : "Toy Story 3",
+  "epochTime" : 1754150563,
+  "nomination" : "5"
+}, {
+  "isWinner" : false,
+  "year" : "2010",
+  "awards" : "2",
+  "movieName" : "Alice in Wonderland",
+  "epochTime" : 1754150563,
+  "nomination" : "3"
+}, {
+  "isWinner" : false,
+  "year" : "2010",
+  "awards" : "1",
+  "movieName" : "Black Swan",
+  "epochTime" : 1754150563,
+  "nomination" : "5"
+}, {
+  "isWinner" : false,
+  "year" : "2010",
+  "awards" : "1",
+  "movieName" : "In a Better World",
+  "epochTime" : 1754150563,
+  "nomination" : "1"
+}, {
+  "isWinner" : false,
+  "year" : "2010",
+  "awards" : "1",
+  "movieName" : "The Lost Thing",
+  "epochTime" : 1754150563,
+  "nomination" : "1"
+}, {
+  "isWinner" : false,
+  "year" : "2010",
+  "awards" : "1",
+  "movieName" : "God of Love",
+  "epochTime" : 1754150563,
+  "nomination" : "1"
+}, {
+  "isWinner" : false,
+  "year" : "2010",
+  "awards" : "1",
+  "movieName" : "The Wolfman",
+  "epochTime" : 1754150563,
+  "nomination" : "1"
+}, {
+  "isWinner" : false,
+  "year" : "2010",
+  "awards" : "1",
+  "movieName" : "Strangers No More",
+  "epochTime" : 1754150563,
+  "nomination" : "1"
+}, {
+  "isWinner" : false,
+  "year" : "2010",
+  "awards" : "1",
+  "movieName" : "Inside Job",
+  "epochTime" : 1754150563,
+  "nomination" : "1"
+} ]

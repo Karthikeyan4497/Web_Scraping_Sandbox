@@ -1,0 +1,106 @@
+[ {
+  "isWinner" : true,
+  "year" : "2012",
+  "awards" : "3",
+  "movieName" : "Argo",
+  "epochTime" : 1754150555,
+  "nomination" : "7"
+}, {
+  "isWinner" : false,
+  "year" : "2012",
+  "awards" : "4",
+  "movieName" : "Life of Pi",
+  "epochTime" : 1754150555,
+  "nomination" : "11"
+}, {
+  "isWinner" : false,
+  "year" : "2012",
+  "awards" : "3",
+  "movieName" : "Les Misérables",
+  "epochTime" : 1754150555,
+  "nomination" : "8"
+}, {
+  "isWinner" : false,
+  "year" : "2012",
+  "awards" : "2",
+  "movieName" : "Lincoln",
+  "epochTime" : 1754150555,
+  "nomination" : "12"
+}, {
+  "isWinner" : false,
+  "year" : "2012",
+  "awards" : "2",
+  "movieName" : "Django Unchained",
+  "epochTime" : 1754150556,
+  "nomination" : "5"
+}, {
+  "isWinner" : false,
+  "year" : "2012",
+  "awards" : "2",
+  "movieName" : "Skyfall",
+  "epochTime" : 1754150556,
+  "nomination" : "5"
+}, {
+  "isWinner" : false,
+  "year" : "2012",
+  "awards" : "1",
+  "movieName" : "Silver Linings Playbook",
+  "epochTime" : 1754150556,
+  "nomination" : "8"
+}, {
+  "isWinner" : false,
+  "year" : "2012",
+  "awards" : "1",
+  "movieName" : "Zero Dark Thirty",
+  "epochTime" : 1754150556,
+  "nomination" : "5"
+}, {
+  "isWinner" : false,
+  "year" : "2012",
+  "awards" : "1",
+  "movieName" : "Amour",
+  "epochTime" : 1754150556,
+  "nomination" : "5"
+}, {
+  "isWinner" : false,
+  "year" : "2012",
+  "awards" : "1",
+  "movieName" : "Anna Karenina",
+  "epochTime" : 1754150556,
+  "nomination" : "4"
+}, {
+  "isWinner" : false,
+  "year" : "2012",
+  "awards" : "1",
+  "movieName" : "Paperman",
+  "epochTime" : 1754150556,
+  "nomination" : "1"
+}, {
+  "isWinner" : false,
+  "year" : "2012",
+  "awards" : "1",
+  "movieName" : "Brave",
+  "epochTime" : 1754150556,
+  "nomination" : "1"
+}, {
+  "isWinner" : false,
+  "year" : "2012",
+  "awards" : "1",
+  "movieName" : "Searching for Sugar Man",
+  "epochTime" : 1754150556,
+  "nomination" : "1"
+}, {
+  "isWinner" : false,
+  "year" : "2012",
+  "awards" : "1",
+  "movieName" : "Inocente",
+  "epochTime" : 1754150556,
+  "nomination" : "1"
+}, {
+  "isWinner" : false,
+  "year" : "2012",
+  "awards" : "1",
+  "movieName" : "Curfew",
+  "epochTime" : 1754150556,
+  "nomination" : "1"
+} ]

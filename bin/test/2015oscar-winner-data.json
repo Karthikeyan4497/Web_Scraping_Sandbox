@@ -1,0 +1,113 @@
+[ {
+  "isWinner" : true,
+  "year" : "2015",
+  "awards" : "2",
+  "movieName" : "Spotlight",
+  "epochTime" : 1754150545,
+  "nomination" : "6"
+}, {
+  "isWinner" : false,
+  "year" : "2015",
+  "awards" : "6",
+  "movieName" : "Mad Max: Fury Road",
+  "epochTime" : 1754150545,
+  "nomination" : "10"
+}, {
+  "isWinner" : false,
+  "year" : "2015",
+  "awards" : "3",
+  "movieName" : "The Revenant",
+  "epochTime" : 1754150545,
+  "nomination" : "12"
+}, {
+  "isWinner" : false,
+  "year" : "2015",
+  "awards" : "1",
+  "movieName" : "Bridge of Spies",
+  "epochTime" : 1754150545,
+  "nomination" : "6"
+}, {
+  "isWinner" : false,
+  "year" : "2015",
+  "awards" : "1",
+  "movieName" : "The Big Short",
+  "epochTime" : 1754150545,
+  "nomination" : "5"
+}, {
+  "isWinner" : false,
+  "year" : "2015",
+  "awards" : "1",
+  "movieName" : "The Danish Girl",
+  "epochTime" : 1754150545,
+  "nomination" : "4"
+}, {
+  "isWinner" : false,
+  "year" : "2015",
+  "awards" : "1",
+  "movieName" : "Room",
+  "epochTime" : 1754150545,
+  "nomination" : "4"
+}, {
+  "isWinner" : false,
+  "year" : "2015",
+  "awards" : "1",
+  "movieName" : "Ex Machina",
+  "epochTime" : 1754150545,
+  "nomination" : "2"
+}, {
+  "isWinner" : false,
+  "year" : "2015",
+  "awards" : "1",
+  "movieName" : "The Hateful Eight",
+  "epochTime" : 1754150546,
+  "nomination" : "2"
+}, {
+  "isWinner" : false,
+  "year" : "2015",
+  "awards" : "1",
+  "movieName" : "Inside Out",
+  "epochTime" : 1754150546,
+  "nomination" : "2"
+}, {
+  "isWinner" : false,
+  "year" : "2015",
+  "awards" : "1",
+  "movieName" : "Amy",
+  "epochTime" : 1754150546,
+  "nomination" : "1"
+}, {
+  "isWinner" : false,
+  "year" : "2015",
+  "awards" : "1",
+  "movieName" : "Bear Story",
+  "epochTime" : 1754150546,
+  "nomination" : "1"
+}, {
+  "isWinner" : false,
+  "year" : "2015",
+  "awards" : "1",
+  "movieName" : "A Girl in the River: The Price of Forgiveness",
+  "epochTime" : 1754150546,
+  "nomination" : "1"
+}, {
+  "isWinner" : false,
+  "year" : "2015",
+  "awards" : "1",
+  "movieName" : "Son of Saul",
+  "epochTime" : 1754150546,
+  "nomination" : "1"
+}, {
+  "isWinner" : false,
+  "year" : "2015",
+  "awards" : "1",
+  "movieName" : "Spectre",
+  "epochTime" : 1754150546,
+  "nomination" : "1"
+}, {
+  "isWinner" : false,
+  "year" : "2015",
+  "awards" : "1",
+  "movieName" : "Stutterer",
+  "epochTime" : 1754150546,
+  "nomination" : "1"
+} ]
